@@ -20,3 +20,5 @@ Generated on: 2025-12-06T18:11:51.075797Z
 2. Implement solutions, time yourself, and add your code to GitHub.
 3. Use the 90-day study plan in `90-day-study-plan.md`.
 
+
+Update 1: minor formatting and content tweaks - 2025-12-06T18:12:12.483630
