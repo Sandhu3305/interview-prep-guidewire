@@ -1,0 +1,22 @@
+# Guidewire Interview Prep — Enhanced Edition
+
+**Purpose:** Comprehensive, study-focused repository for full-stack/backend engineers targeting roles like Guidewire.
+
+Generated on: 2025-12-06T18:11:51.075797Z
+
+## Contents
+- DSA (30 Q&A)
+- Core Java (30 Q&A)
+- System Design (30 Q&A)
+- Spring Boot (25 Q&A)
+- Concurrency (25 Q&A)
+- Angular (10 Q&A)
+- SQL Server (10 Q&A)
+- Azure (10 Q&A)
+- Kubernetes (10 Q&A)
+
+## How to use
+1. Start with DSA and Core Java chapters.
+2. Implement solutions, time yourself, and add your code to GitHub.
+3. Use the 90-day study plan in `90-day-study-plan.md`.
+
